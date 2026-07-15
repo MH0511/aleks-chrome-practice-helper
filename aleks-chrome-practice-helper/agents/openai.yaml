@@ -1,0 +1,6 @@
+interface:
+  display_name: "ALEKS Chrome Practice Helper"
+  short_description: "Solve and check ALEKS questions in Chrome"
+  default_prompt: "Use $aleks-chrome-practice-helper to continue the ALEKS questions in my current Chrome tab, fill each answer, click Check, and continue without submitting the assignment."
+policy:
+  allow_implicit_invocation: true
